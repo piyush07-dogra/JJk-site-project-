@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#startScreen {
+    position: absolute;
+    cursor: pointer;
+    text-align: center;
+}
+
+#startScreen h1 {
+    font-size: 40px;
+    letter-spacing: 5px;
+    animation: pulse 2s infinite;
+}
+
+#mainContent {
+    text-align: center;
+    opacity: 0;
+    transition: opacity 2s ease;
+}
+
+#mainContent.show {
+    opacity: 1;
+}
+
+.glow {
+    font-size: 60px;
+    text-shadow:
+        0 0 10px #ff0000,
+        0 0 20px #ff0000,
+        0 0 40px #ff0000;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
